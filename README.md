@@ -11,11 +11,11 @@
 
 ## 📸 Screenshots
 
-![LuxeEstate Home](frontend/public/screenshots/home_preview.png)
+![LuxeEstate Home](screenshots/home_preview.png)
 
 | Property Listings | Property Details |
 | ----------------- | ---------------- |
-| ![Listings](frontend/public/screenshots/listings.png) | ![Details](frontend/public/screenshots/details.png) |
+| ![Listings](screenshots/listings.png) | ![Details](screenshots/details.png) |
 
 ---
 
